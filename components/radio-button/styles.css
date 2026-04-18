@@ -1,0 +1,99 @@
+:root {
+  --surface-default: #ffffff;
+  --surface-hover: #e6f2fa;
+  --surface-action: #017dc5;
+  --surface-action-hover: #014b76;
+  --surface-disabled: #e8e8e8;
+  --border-action: #017dc5;
+  --border-action-hover: #014b76;
+  --border-disabled: #bbbbbb;
+  --dot-default: #ffffff;
+  --dot-disabled: #b1b1b1;
+  --canvas-border: #8b5cf6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-width: 320px;
+  padding: 24px;
+  font-family: Geist, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(1, 125, 197, 0.08), transparent 38%),
+    linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+}
+
+.canvas {
+  width: min(100%, 480px);
+}
+
+.radio-board {
+  display: inline-flex;
+  padding: 20px;
+  border: 1.5px dashed var(--canvas-border);
+  border-radius: 10px;
+  background: var(--surface-default);
+}
+
+.radio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 24px);
+  gap: 15px 23px;
+}
+
+.radio-button {
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--border-action);
+  border-radius: 40px;
+  background: var(--surface-default);
+}
+
+.radio-button.is-hover {
+  border-color: var(--border-action-hover);
+  background: var(--surface-hover);
+}
+
+.radio-button.is-disabled {
+  border-color: var(--border-disabled);
+  background: var(--surface-disabled);
+}
+
+.radio-button.is-selected {
+  position: relative;
+  padding: 8px;
+  background: var(--surface-action);
+  border-color: var(--border-action);
+}
+
+.radio-button.is-selected.is-hover {
+  background: var(--surface-action-hover);
+  border-color: var(--border-action-hover);
+}
+
+.radio-button.is-selected.is-disabled {
+  background: var(--surface-disabled);
+  border-color: var(--border-disabled);
+}
+
+.radio-button.is-selected::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  background: var(--dot-default);
+}
+
+.radio-button.is-selected.is-disabled::after {
+  background: var(--dot-disabled);
+}

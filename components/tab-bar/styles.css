@@ -1,0 +1,118 @@
+:root {
+  --border-default: #bbbbbb;
+  --border-action: #017dc5;
+  --text-default: #000000;
+  --icon-default: #017dc5;
+  --canvas-border: #8b5cf6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-width: 320px;
+  padding: 24px;
+  font-family: Geist, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(1, 125, 197, 0.08), transparent 38%),
+    linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+}
+
+.canvas {
+  width: min(100%, 920px);
+}
+
+.tabbar-shell {
+  display: inline-flex;
+  padding: 20px;
+  border: 1.5px dashed var(--canvas-border);
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.tabbar {
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  border-bottom: 1px solid var(--border-default);
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.tabbar-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  flex: 0 0 auto;
+  padding: 8px 12px;
+  border-radius: 50px;
+  color: var(--text-default);
+}
+
+.tabbar-item.is-selected {
+  border-bottom: 2px solid var(--border-action);
+  border-radius: 10px;
+}
+
+.tabbar-item.is-selected .tabbar-label {
+  font-weight: 600;
+}
+
+.tabbar-label {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.tabbar-icon {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  color: var(--icon-default);
+}
+
+.heart-icon::before,
+.heart-icon::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 13px;
+  border: 2px solid currentColor;
+  border-bottom: 0;
+  border-radius: 8px 8px 0 0;
+  background: transparent;
+  top: 2px;
+}
+
+.heart-icon::before {
+  left: 4px;
+  transform: rotate(-45deg);
+  transform-origin: bottom left;
+}
+
+.heart-icon::after {
+  left: 8px;
+  transform: rotate(45deg);
+  transform-origin: bottom right;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 16px;
+  }
+
+  .tabbar-shell {
+    width: 100%;
+  }
+}

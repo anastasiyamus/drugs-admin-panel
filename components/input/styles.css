@@ -1,0 +1,144 @@
+:root {
+  --surface-default: #ffffff;
+  --surface-success: #f2fbe6;
+  --surface-error: #f9e6e6;
+  --border-default: #bbbbbb;
+  --border-success: #c8ef99;
+  --border-error: #e69999;
+  --text-body: #555555;
+  --text-body-2: #bbbbbb;
+  --text-error: #c00000;
+  --icon-action: #017dc5;
+  --canvas-border: #8b5cf6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-width: 320px;
+  padding: 24px;
+  font-family: Geist, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(1, 125, 197, 0.08), transparent 38%),
+    linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+}
+
+.canvas {
+  width: min(100%, 980px);
+}
+
+.input-board {
+  display: inline-flex;
+  padding: 18px;
+  border: 1.5px dashed var(--canvas-border);
+  border-radius: 10px;
+  background: var(--surface-default);
+}
+
+.input-stack {
+  display: grid;
+  gap: 20px;
+  width: 390px;
+}
+
+.input-block {
+  display: grid;
+  gap: 8px;
+}
+
+.input-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-body);
+}
+
+.label-text {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.help-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--icon-action);
+  border-radius: 50%;
+  color: var(--icon-action);
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.input-field {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  background: var(--surface-default);
+}
+
+.input-default {
+  border-color: var(--border-default);
+  background: var(--surface-default);
+}
+
+.input-success {
+  border-color: var(--border-success);
+  background: var(--surface-success);
+}
+
+.input-error {
+  border-color: var(--border-error);
+  background: var(--surface-error);
+}
+
+.input-placeholder {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  color: var(--text-body-2);
+}
+
+.hint-text {
+  margin: 0;
+  min-width: 100%;
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 400;
+  color: var(--text-body);
+}
+
+.hint-text.is-error {
+  color: var(--text-error);
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 16px;
+  }
+
+  .input-board {
+    display: block;
+    padding: 16px;
+  }
+
+  .input-stack {
+    width: 100%;
+  }
+}

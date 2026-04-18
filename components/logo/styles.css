@@ -1,0 +1,92 @@
+:root {
+  --dark: #191a23;
+  --canvas-border: #8b5cf6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-width: 320px;
+  padding: 24px;
+  font-family: "Wix Madefor Display", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(25, 26, 35, 0.08), transparent 38%),
+    linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+}
+
+.canvas {
+  width: min(100%, 420px);
+}
+
+.logo-board {
+  display: inline-flex;
+  padding: 20px;
+  border: 1.5px dashed var(--canvas-border);
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+}
+
+.logo-mark {
+  position: relative;
+  width: 36px;
+  height: 32px;
+  border-radius: 10px;
+  background: var(--dark);
+  flex: 0 0 36px;
+  overflow: hidden;
+}
+
+.logo-mark::before,
+.logo-mark::after {
+  content: "";
+  position: absolute;
+  background: #ffffff;
+  border-radius: 999px;
+}
+
+.logo-mark::before {
+  width: 28px;
+  height: 5px;
+  left: 4px;
+  top: 13px;
+  transform: rotate(42deg);
+  box-shadow:
+    -8px -9px 0 0 #ffffff,
+    8px 9px 0 0 #ffffff;
+}
+
+.logo-mark::after {
+  width: 5px;
+  height: 26px;
+  left: 15px;
+  top: 3px;
+  transform: rotate(42deg);
+  box-shadow:
+    -8px 8px 0 0 #ffffff,
+    8px -8px 0 0 #ffffff;
+}
+
+.logo-text {
+  font-size: 25px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #000000;
+  white-space: nowrap;
+}

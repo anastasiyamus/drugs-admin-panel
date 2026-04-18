@@ -1,0 +1,196 @@
+:root {
+  --surface-default: #ffffff;
+  --surface-hover: #e6f2fa;
+  --surface-disabled: #e8e8e8;
+  --border-default: #bbbbbb;
+  --border-action: #017dc5;
+  --border-disabled: #bbbbbb;
+  --text-body: #555555;
+  --text-body-2: #bbbbbb;
+  --text-disabled: #8e8e8e;
+  --icon-default: #222222;
+  --icon-disabled: #9b9b9b;
+  --canvas-border: #8b5cf6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-width: 320px;
+  padding: 24px;
+  font-family: Geist, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(1, 125, 197, 0.08), transparent 38%),
+    linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+}
+
+.canvas {
+  width: min(100%, 1100px);
+}
+
+.field-board {
+  padding: 18px;
+  border: 1.5px dashed var(--canvas-border);
+  border-radius: 10px;
+  background: var(--surface-default);
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(390px, 1fr));
+  gap: 20px 68px;
+  align-items: start;
+}
+
+.field-input {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  width: 390px;
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  background: var(--surface-default);
+}
+
+.field-input.is-hover {
+  border-color: var(--border-action);
+  background: var(--surface-hover);
+}
+
+.field-input.is-disabled {
+  border-color: var(--border-disabled);
+  background: var(--surface-disabled);
+  color: var(--text-disabled);
+}
+
+.field-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  color: var(--text-body);
+}
+
+.field-text.is-placeholder {
+  color: var(--text-body-2);
+}
+
+.field-input.is-disabled .field-text {
+  color: var(--text-disabled);
+}
+
+.field-icon {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+}
+
+.user-icon {
+  color: var(--icon-default);
+}
+
+.user-icon::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 2px;
+  width: 5px;
+  height: 5px;
+  border: 1.75px solid currentColor;
+  border-radius: 50%;
+  transform: translateX(-50%);
+}
+
+.user-icon::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 2px;
+  width: 10px;
+  height: 6px;
+  border: 1.75px solid currentColor;
+  border-top-left-radius: 7px;
+  border-top-right-radius: 7px;
+  border-bottom: 0;
+  transform: translateX(-50%);
+}
+
+.help-icon {
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  color: var(--icon-default);
+}
+
+.help-icon::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 3px;
+  width: 7px;
+  height: 7px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  transform: translateX(-42%) rotate(24deg);
+}
+
+.help-icon::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 3px;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: currentColor;
+  transform: translateX(-50%);
+  box-shadow: 0 -5px 0 currentColor;
+}
+
+.field-input.is-disabled .field-icon {
+  color: var(--icon-disabled);
+}
+
+.field-grid > :nth-child(5) {
+  grid-column: 1;
+}
+
+@media (max-width: 980px) {
+  .field-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .field-grid > :nth-child(5) {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 16px;
+  }
+
+  .field-board {
+    padding: 16px;
+  }
+
+  .field-input {
+    width: 100%;
+  }
+}

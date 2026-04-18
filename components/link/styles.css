@@ -1,0 +1,151 @@
+:root {
+  --surface-disabled: #e8e8e8;
+  --text-default: #555555;
+  --text-hover: #014b76;
+  --text-disabled: #8e8e8e;
+  --icon-default: #222222;
+  --icon-hover: #014b76;
+  --icon-disabled: #9b9b9b;
+  --canvas-border: #8b5cf6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-width: 320px;
+  padding: 24px;
+  font-family: Geist, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(1, 125, 197, 0.08), transparent 38%),
+    linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+}
+
+.canvas {
+  width: min(100%, 520px);
+}
+
+.link-board {
+  display: inline-flex;
+  padding: 20px;
+  border: 1.5px dashed var(--canvas-border);
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.link-grid {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 20px 34px;
+}
+
+.link-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-default);
+}
+
+.link-item.is-inline .link-label {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.link-item.is-hover {
+  color: var(--text-hover);
+}
+
+.link-item.is-disabled {
+  padding: 0 4px;
+  border-radius: 5px;
+  background: var(--surface-disabled);
+  color: var(--text-disabled);
+}
+
+.link-label {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.link-icon {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  color: var(--icon-default);
+}
+
+.link-item.is-hover .link-icon {
+  color: var(--icon-hover);
+}
+
+.link-item.is-disabled .link-icon {
+  color: var(--icon-disabled);
+}
+
+.home-icon::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  right: 3px;
+  bottom: 3px;
+  height: 8px;
+  border: 2px solid currentColor;
+  border-top: 0;
+  border-radius: 1px;
+}
+
+.home-icon::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 2px;
+  width: 10px;
+  height: 10px;
+  border-left: 2px solid currentColor;
+  border-top: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.chain-icon::before,
+.chain-icon::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 6px;
+  border: 2px solid currentColor;
+  border-radius: 6px;
+  transform: rotate(-35deg);
+}
+
+.chain-icon::before {
+  left: 2px;
+  top: 7px;
+}
+
+.chain-icon::after {
+  right: 2px;
+  top: 3px;
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 16px;
+  }
+
+  .link-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

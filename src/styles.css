@@ -1,0 +1,594 @@
+:root {
+  --font-geist-sans: "Geist";
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-family-text);
+  background: var(--color-gray-50);
+  color: var(--text-heading);
+}
+
+.admin-shell {
+  background: var(--color-gray-50);
+  gap: 32px;
+  grid-template-columns: 320px minmax(0, 1fr);
+  padding: 32px;
+}
+
+.admin-shell .app-shell__content {
+  max-width: none;
+  padding-top: 0;
+}
+
+.admin-shell .app-shell__brand {
+  padding: 28px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(25, 26, 35, 0.06);
+}
+
+.admin-shell .app-shell__brand h1 {
+  margin-top: 12px;
+  font-size: 34px;
+  line-height: 42px;
+}
+
+.admin-shell .app-shell__nav-list {
+  gap: 12px;
+}
+
+.admin-shell .ds-menu-item {
+  align-items: center;
+  min-height: 54px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(25, 26, 35, 0.06);
+}
+
+.admin-shell .ds-page {
+  gap: 24px;
+}
+
+.admin-shell .ds-page__section {
+  padding: 32px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(25, 26, 35, 0.06);
+}
+
+.admin-shell .ds-page__header h1 {
+  font-size: 42px;
+  line-height: 52px;
+}
+
+.admin-shell .ds-page__header p,
+.admin-shell .ds-results-header__text {
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.admin-shell .ds-search-form {
+  gap: 14px;
+}
+
+.admin-shell .ds-search-form__row {
+  gap: 16px;
+}
+
+.admin-shell .ds-label,
+.admin-shell .ds-checkbox-option__label,
+.admin-shell .ds-input,
+.admin-shell .ds-select {
+  font-size: 17px;
+  line-height: 26px;
+}
+
+.admin-shell .ds-input,
+.admin-shell .ds-select {
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.admin-shell .ds-button {
+  min-height: 48px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 17px;
+  line-height: 26px;
+  box-shadow: none;
+}
+
+.admin-shell .ds-card {
+  min-height: 96px;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.admin-shell .ds-card:hover {
+  transform: none;
+}
+
+.admin-shell .ds-card__title {
+  font-size: 26px;
+  line-height: 34px;
+}
+
+.admin-shell .ds-card__meta,
+.admin-shell .ds-field__hint {
+  font-size: 15px;
+  line-height: 24px;
+}
+
+.admin-shell .ds-modal {
+  width: min(100%, 720px);
+  border-radius: 8px;
+  box-shadow: 0 18px 44px rgba(16, 32, 51, 0.16);
+}
+
+.admin-shell .ds-modal__header {
+  padding: 32px 32px 18px;
+}
+
+.admin-shell .ds-modal__body {
+  padding: 0 32px 32px;
+}
+
+.admin-shell .ds-modal__header h2 {
+  font-size: 36px;
+  line-height: 44px;
+}
+
+.admin-shell .ds-form {
+  gap: 24px;
+}
+
+.admin-shell .ds-skeleton,
+.admin-shell .ds-state-box {
+  border-radius: 8px;
+}
+
+.admin-search-form,
+.admin-edit-form,
+.admin-results-list,
+.admin-back-link {
+  margin-top: 24px;
+}
+
+.admin-page-message {
+  min-height: 104px;
+  padding: 24px;
+  width: 100%;
+  border-radius: 8px;
+  background: var(--surface-success);
+  box-shadow: none;
+}
+
+.admin-page-message .ds-snackbar__close {
+  min-height: auto;
+  padding: 0;
+  box-shadow: none;
+}
+
+.admin-status-text {
+  color: var(--text-action);
+}
+
+.admin-status-text.is-success {
+  color: var(--text-success);
+}
+
+.admin-scroll-sentinel {
+  min-height: 1px;
+}
+
+.admin-load-more {
+  margin-top: 20px;
+}
+
+.admin-card-stack {
+  align-items: stretch;
+  display: grid;
+  width: 100%;
+}
+
+.admin-card-main {
+  align-items: flex-start;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  width: 100%;
+}
+
+.admin-card-main .ds-card__content {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-card-main .ds-inline-actions {
+  align-items: flex-start;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  gap: 12px;
+  grid-column: 2;
+  justify-content: flex-end;
+  max-width: 360px;
+}
+
+.admin-card-main .ds-button {
+  white-space: nowrap;
+}
+
+.admin-card-main > .ds-button {
+  flex: 0 0 auto;
+  grid-column: 2;
+  justify-self: end;
+}
+
+.admin-card-accordion {
+  margin-top: 18px;
+}
+
+.admin-guidelines-summary {
+  grid-template-columns: minmax(0, 180px) minmax(0, 1fr);
+}
+
+.admin-guidelines-summary dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-review-list .admin-guidelines-summary {
+  grid-template-columns: 1fr;
+  gap: 4px 0;
+}
+
+.admin-review-list .admin-guidelines-summary dt {
+  color: var(--text-body-2);
+  margin-top: 12px;
+}
+
+.admin-review-list .admin-guidelines-summary dt:first-child {
+  margin-top: 0;
+}
+
+.admin-review-list .admin-guidelines-summary dd {
+  color: var(--text-heading);
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.admin-search-form__row--with-select {
+  grid-template-columns: minmax(0, 1fr) minmax(180px, 220px) auto auto;
+}
+
+.admin-search-form__row--drug-filters {
+  grid-template-columns: minmax(0, 1fr) minmax(170px, 200px) minmax(170px, 200px) minmax(170px, 200px) auto auto;
+}
+
+.admin-temp-drug-search-row {
+  grid-template-columns: minmax(0, 1fr) auto auto;
+}
+
+.admin-food-search-row {
+  grid-template-columns: minmax(0, 1fr) auto auto;
+}
+
+.admin-filter-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+}
+
+.admin-checkbox-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+
+.admin-drug-form-list {
+  display: grid;
+  gap: 12px;
+  list-style-position: inside;
+  padding-left: 0;
+}
+
+.admin-drug-form-list__item {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.admin-temp-drug-details {
+  animation: admin-expand 160ms ease-out;
+}
+
+.admin-status-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 2px 10px;
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  background: var(--surface-disabled);
+  color: var(--text-body);
+}
+
+.admin-status-badge--success {
+  border-color: var(--border-success);
+  background: var(--surface-success);
+  color: var(--text-success);
+}
+
+.admin-status-badge--warning {
+  border-color: #d97706;
+  background: #fff7ed;
+  color: #b45309;
+}
+
+.admin-status-badge--error {
+  border-color: var(--border-error);
+  background: var(--surface-error);
+  color: var(--text-error);
+}
+
+.admin-status-badge--info {
+  border-color: var(--border-action);
+  background: var(--surface-action-hover-2);
+  color: var(--text-action);
+}
+
+.admin-import-options {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.admin-plain-list {
+  display: grid;
+  gap: 8px;
+  padding-left: 20px;
+}
+
+.admin-mapping-list {
+  display: grid;
+  gap: 16px;
+}
+
+.admin-mapping-row {
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+}
+
+.admin-state-actions {
+  margin-top: 18px;
+}
+
+.admin-confirm-modal {
+  width: min(100%, 460px);
+}
+
+.admin-review-layout {
+  align-items: flex-start;
+  display: flex;
+  gap: 16px;
+  width: 100%;
+}
+
+.admin-review-list {
+  align-self: start;
+  flex: 0 0 380px;
+  min-width: 380px;
+  position: sticky;
+  top: 24px;
+  width: 380px;
+}
+
+.admin-review-list .ds-results-list,
+.admin-review-list .ds-card {
+  width: 100%;
+}
+
+.admin-review-list .admin-card-main {
+  align-items: stretch;
+  grid-template-columns: 1fr;
+}
+
+.admin-review-list .admin-card-main .ds-inline-actions {
+  grid-column: 1;
+  justify-content: flex-start;
+  max-width: none;
+}
+
+.admin-review-list-card {
+  display: grid;
+  gap: 8px;
+  text-align: left;
+}
+
+.admin-review-list-card.is-selected {
+  border-color: var(--border-action);
+}
+
+.admin-card-stack.is-selected {
+  border-color: var(--border-action);
+}
+
+.admin-review-content {
+  display: grid;
+  flex: 1 1 auto;
+  gap: 24px;
+  min-width: 0;
+  width: 100%;
+}
+
+.admin-review-content > .ds-page__section {
+  width: 100%;
+}
+
+.admin-review-form-grid,
+.admin-review-reference-list {
+  display: grid;
+  gap: 16px;
+}
+
+.admin-review-form-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.admin-reference-row {
+  align-items: end;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.admin-reference-field {
+  position: relative;
+}
+
+.admin-reference-actions {
+  justify-content: flex-end;
+}
+
+.admin-autocomplete-list {
+  display: grid;
+  gap: 4px;
+  padding: 8px;
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  background: var(--surface-default);
+}
+
+.admin-autocomplete-item {
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-heading);
+  cursor: pointer;
+  text-align: left;
+}
+
+.admin-autocomplete-item:hover {
+  background: var(--surface-action-hover-2);
+}
+
+.admin-review-validation.is-success {
+  border-color: var(--border-success);
+  background: var(--surface-success);
+}
+
+@media (max-width: 760px) {
+  .admin-shell {
+    padding: 18px;
+    gap: 22px;
+  }
+
+  .admin-shell .app-shell__brand,
+  .admin-shell .ds-page__section {
+    padding: 22px;
+  }
+
+  .admin-shell .ds-page__header h1 {
+    font-size: 34px;
+    line-height: 42px;
+  }
+
+  .admin-shell .ds-modal__header {
+    padding: 22px 22px 14px;
+  }
+
+  .admin-shell .ds-modal__body {
+    padding: 0 22px 22px;
+  }
+
+  .admin-shell .ds-inline-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-card-main {
+    align-items: stretch;
+    grid-template-columns: 1fr;
+  }
+
+  .admin-card-main > .ds-button {
+    grid-column: 1;
+    justify-self: stretch;
+  }
+
+  .admin-card-main .ds-inline-actions {
+    grid-column: 1;
+    justify-content: stretch;
+    max-width: none;
+  }
+
+  .admin-search-form__row--with-select {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-search-form__row--drug-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-temp-drug-search-row,
+  .admin-food-search-row,
+  .admin-filter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-drug-form-list__item {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-import-options {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-mapping-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-review-form-grid,
+  .admin-reference-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-review-layout {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-review-list {
+    flex: 1 1 auto;
+    min-width: 0;
+    position: static;
+    width: 100%;
+  }
+}
+
+@keyframes admin-expand {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

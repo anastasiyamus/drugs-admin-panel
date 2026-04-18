@@ -1,0 +1,210 @@
+:root {
+  /* Primary color system mapped from the Figma Blue palette */
+  --color-primary-50: #e6f2fa;
+  --color-primary-100: #cce5f3;
+  --color-primary-200: #99cbe8;
+  --color-primary-300: #67b1dc;
+  --color-primary-400: #3497d1;
+  --color-primary: #017dc5;
+  --color-primary-default: #017dc5;
+  --color-primary-600: #01649e;
+  --color-primary-700: #014b76;
+  --color-primary-800: #00324f;
+
+  /* Warning color system mapped from the Figma Yellow palette */
+  --color-warning-50: #fff7e6;
+  --color-warning-100: #ffefcc;
+  --color-warning-200: #ffdf9a;
+  --color-warning-300: #ffcf67;
+  --color-warning-400: #ffbf35;
+  --color-warning: #ffaf02;
+  --color-warning-default: #ffaf02;
+  --color-warning-600: #cc8c02;
+  --color-warning-700: #996901;
+  --color-warning-800: #664601;
+
+  /* Error color system mapped from the Figma Red palette */
+  --color-error-50: #f9e6e6;
+  --color-error-100: #f2cccc;
+  --color-error-200: #e69999;
+  --color-error-300: #d96666;
+  --color-error-400: #cd3333;
+  --color-error: #c00000;
+  --color-error-default: #c00000;
+  --color-error-600: #9a0000;
+  --color-error-700: #730000;
+  --color-error-800: #4d0000;
+
+  /* Success color system mapped from the Figma Green palette */
+  --color-success-50: #f2fbe6;
+  --color-success-100: #e4f7cc;
+  --color-success-200: #c8ef99;
+  --color-success-300: #ade766;
+  --color-success-400: #91df33;
+  --color-success: #76d700;
+  --color-success-default: #76d700;
+  --color-success-600: #5eac00;
+  --color-success-700: #478100;
+  --color-success-800: #2f5600;
+
+  /* Neutral color system mapped from the Figma Gray palette */
+  --color-neutral-50: #f4f4f4;
+  --color-neutral-100: #e8e8e8;
+  --color-neutral-200: #d2d2d2;
+  --color-neutral-300: #bbbbbb;
+  --color-neutral-400: #a5a5a5;
+  --color-neutral: #8e8e8e;
+  --color-neutral-default: #8e8e8e;
+  --color-neutral-600: #727272;
+  --color-neutral-700: #555555;
+  --color-neutral-800: #393939;
+
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* Raw palette aliases */
+  --color-blue-50: #e6f2fa;
+  --color-blue-100: #cce5f3;
+  --color-blue-200: #99cbe8;
+  --color-blue-300: #67b1dc;
+  --color-blue-400: #3497d1;
+  --color-blue-default: #017dc5;
+  --color-blue-600: #01649e;
+  --color-blue-700: #014b76;
+  --color-blue-800: #00324f;
+
+  --color-yellow-50: #fff7e6;
+  --color-yellow-100: #ffefcc;
+  --color-yellow-200: #ffdf9a;
+  --color-yellow-300: #ffcf67;
+  --color-yellow-400: #ffbf35;
+  --color-yellow-default: #ffaf02;
+  --color-yellow-600: #cc8c02;
+  --color-yellow-700: #996901;
+  --color-yellow-800: #664601;
+
+  --color-red-50: #f9e6e6;
+  --color-red-100: #f2cccc;
+  --color-red-200: #e69999;
+  --color-red-300: #d96666;
+  --color-red-400: #cd3333;
+  --color-red-default: #c00000;
+  --color-red-600: #9a0000;
+  --color-red-700: #730000;
+  --color-red-800: #4d0000;
+
+  --color-green-50: #f2fbe6;
+  --color-green-100: #e4f7cc;
+  --color-green-200: #c8ef99;
+  --color-green-300: #ade766;
+  --color-green-400: #91df33;
+  --color-green-default: #76d700;
+  --color-green-600: #5eac00;
+  --color-green-700: #478100;
+  --color-green-800: #2f5600;
+
+  --color-gray-50: #f4f4f4;
+  --color-gray-100: #e8e8e8;
+  --color-gray-200: #d2d2d2;
+  --color-gray-300: #bbbbbb;
+  --color-gray-400: #a5a5a5;
+  --color-gray-default: #8e8e8e;
+  --color-gray-600: #727272;
+  --color-gray-700: #555555;
+  --color-gray-800: #393939;
+
+  /* Typography tokens from the Figma type scale */
+  --font-family-text: var(--font-geist-sans), "Segoe UI", sans-serif;
+  --font-family-brand: "Wix Madefor Display", "Segoe UI", sans-serif;
+
+  --font-size-h1: 60px;
+  --line-height-h1: 72px;
+  --paragraph-spacing-h1: 40px;
+  --font-size-h2: 48px;
+  --line-height-h2: 60px;
+  --paragraph-spacing-h2: 32px;
+  --font-size-h3: 40px;
+  --line-height-h3: 48px;
+  --paragraph-spacing-h3: 24px;
+  --font-size-h4: 32px;
+  --line-height-h4: 40px;
+  --paragraph-spacing-h4: 20px;
+  --font-size-h5: 24px;
+  --line-height-h5: 32px;
+  --paragraph-spacing-h5: 16px;
+  --font-size-h6: 20px;
+  --line-height-h6: 28px;
+  --paragraph-spacing-h6: 16px;
+
+  --font-size-xsm: 12px;
+  --line-height-xsm: 20px;
+  --paragraph-spacing-xsm: 12px;
+  --font-size-sm: 14px;
+  --line-height-sm: 24px;
+  --paragraph-spacing-sm: 16px;
+  --font-size-md: 16px;
+  --line-height-md: 24px;
+  --paragraph-spacing-md: 16px;
+  --font-size-lg: 20px;
+  --line-height-lg: 28px;
+  --paragraph-spacing-lg: 20px;
+
+  /* Border width scale */
+  --border-width-none: 0;
+  --border-width-sm: 1px;
+  --border-width-md: 2px;
+  --border-width-lg: 4px;
+
+  /* Text semantic colors */
+  --text-heading: var(--color-neutral-800);
+  --text-body: var(--color-neutral-700);
+  --text-body-2: var(--color-neutral-300);
+  --text-action: var(--color-primary);
+  --text-action-hover: var(--color-primary-700);
+  --text-disabled: var(--color-neutral);
+  --text-warning: var(--color-warning-600);
+  --text-error: var(--color-error);
+  --text-success: var(--color-success-600);
+  --text-on-action: var(--color-white);
+
+  /* Icon semantic colors */
+  --icon-default: var(--color-neutral-800);
+  --icon-action: var(--color-primary);
+  --icon-action-hover: var(--color-primary-700);
+  --icon-disabled: var(--color-neutral);
+  --icon-warning: var(--color-warning);
+  --icon-error: var(--color-error);
+  --icon-success: var(--color-success);
+  --icon-on-action: var(--color-white);
+
+  /* Surface semantic colors */
+  --surface-page: var(--color-white);
+  --surface-default: var(--color-white);
+  --surface-action: var(--color-primary);
+  --surface-action-hover: var(--color-primary-700);
+  --surface-action-hover-2: var(--color-primary-50);
+
+  --surface-success: var(--color-success-50);
+  --surface-success-2: var(--color-success);
+  --surface-success-3: var(--color-success-200);
+
+  --surface-warning: var(--color-warning-50);
+  --surface-warning-2: var(--color-warning);
+  --surface-warning-3: var(--color-warning-200);
+
+  --surface-error: var(--color-error-50);
+  --surface-error-2: var(--color-error);
+  --surface-error-3: var(--color-error-200);
+
+  --surface-disabled: var(--color-neutral-100);
+
+  /* Border semantic colors */
+  --border-default: var(--color-neutral-300);
+  --border-success: var(--color-success-200);
+  --border-warning: var(--color-warning-200);
+  --border-error: var(--color-error-200);
+  --border-action: var(--color-primary);
+  --border-action-hover: var(--color-primary-700);
+  --border-focus: var(--color-primary);
+  --border-disabled: var(--color-neutral-300);
+}

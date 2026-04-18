@@ -1,0 +1,101 @@
+:root {
+  --surface-default: #ffffff;
+  --border-default: #bbbbbb;
+  --text-body: #555555;
+  --text-body-2: #bbbbbb;
+  --icon-default: #222222;
+  --icon-action: #017dc5;
+  --canvas-border: #8b5cf6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-width: 320px;
+  padding: 24px;
+  font-family: Geist, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(1, 125, 197, 0.08), transparent 38%),
+    linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+}
+
+.canvas {
+  width: min(100%, 680px);
+}
+
+.textarea-block {
+  width: 525px;
+}
+
+.textarea-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  color: var(--text-body);
+}
+
+.label-text {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.help-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--icon-default);
+  border-radius: 50%;
+  color: var(--icon-default);
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 700;
+  flex: 0 0 20px;
+}
+
+.help-icon.is-blue {
+  border-color: var(--icon-action);
+  color: var(--icon-action);
+}
+
+.textarea-field {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  min-height: 202px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-default);
+  background: var(--surface-default);
+}
+
+.textarea-placeholder {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  color: var(--text-body-2);
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 16px;
+  }
+
+  .textarea-block {
+    width: 100%;
+  }
+}

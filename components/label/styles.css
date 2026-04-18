@@ -1,0 +1,87 @@
+:root {
+  --surface-default: #ffffff;
+  --text-body: #555555;
+  --icon-action: #017dc5;
+  --icon-error: #c00000;
+  --canvas-border: #8b5cf6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-width: 320px;
+  padding: 24px;
+  font-family: Geist, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(1, 125, 197, 0.08), transparent 38%),
+    linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+}
+
+.canvas {
+  width: min(100%, 980px);
+}
+
+.label-board {
+  display: inline-flex;
+  padding: 18px;
+  border: 1.5px dashed var(--canvas-border);
+  border-radius: 10px;
+  background: var(--surface-default);
+}
+
+.label-stack {
+  display: grid;
+  gap: 20px;
+}
+
+.field-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  min-height: 24px;
+  color: var(--text-body);
+}
+
+.label-text {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.help-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--icon-action);
+  border-radius: 50%;
+  color: var(--icon-action);
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.field-label.is-required {
+  padding-left: 8px;
+}
+
+.required-mark {
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--icon-error);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
